@@ -5,6 +5,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/vendor/autoload.php';
 
 use pocketmine\network\mcpe\NetworkBinaryStream;
+use pocketmine\nbt\BigEndianNBTStream;
 use pocketmine\nbt\tag\CompoundTag;
 use pocketmine\nbt\tag\ListTag;
 
@@ -14,11 +15,19 @@ $r12Path    = __DIR__ . '/input/old/r12_to_current_block_map.json';
 $nbtNewPath = __DIR__ . '/input/new/canonical_block_states.nbt';
 $outputPath = __DIR__ . '/output/r12_to_current_block_map.json';
 
-if (!file_exists($nbtOldPath) || !file_exists($r12Path) || !file_exists($nbtNewPath)) {
-	die("ERROR: Please ensure the old NBT, old R12 JSON, and new NBT files are present!\n");
+// Use block_palette.nbt if there is no canonical_block_states.nbt
+if (!file_exists($nbtOldPath) && file_exists(__DIR__ . '/input/old/block_palette.nbt')) {
+	$nbtOldPath = __DIR__ . '/input/old/block_palette.nbt';
+}
+if (!file_exists($nbtNewPath) && file_exists(__DIR__ . '/input/new/block_palette.nbt')) {
+	$nbtNewPath = __DIR__ . '/input/new/block_palette.nbt';
 }
 
-echo "1. Parsing old and new canonical_block_states.nbt files...\n";
+if (!file_exists($nbtOldPath) || !file_exists($r12Path) || !file_exists($nbtNewPath)) {
+	die("ERROR: Please ensure the old canonical_block_states.nbt / block_palette.nbt, old R12 JSON, and new NBT files are present!\n");
+}
+
+echo "1. Parsing old and new canonical_block_states.nbt/block_palette.nbt files...\n";
 $oldCanonical = parseNbtStates($nbtOldPath);
 $newCanonical = parseNbtStates($nbtNewPath);
 
@@ -104,15 +113,47 @@ echo "SUCCESS! Modified block states in R12: $updatedCount\n";
 // --- HELPER FUNCTIONS ---
 
 /**
- * Parses an NBT file and converts all compound tags into associative PHP arrays.
+ * Parses an NBT file (supports both canonical_block_states.nbt and block_palette.nbt)
+ * and converts all compound tags into associative PHP arrays.
  */
 function parseNbtStates(string $path) : array {
-	$stream = new NetworkBinaryStream(file_get_contents($path));
+	$content = file_get_contents($path);
 	$states = [];
+
+	// Check if it's a block_palette.nbt (gzip compressed BigEndian NBT)
+	$decompressed = @gzdecode($content);
+	if ($decompressed !== false) {
+		try {
+			$bigEndianStream = new BigEndianNBTStream();
+			$root = $bigEndianStream->read($decompressed);
+			if ($root instanceof CompoundTag) {
+				$rootValues = $root->getValue();
+				if (isset($rootValues['blocks']) && $rootValues['blocks'] instanceof ListTag) {
+					foreach ($rootValues['blocks']->getValue() as $blockCompound) {
+						if ($blockCompound instanceof CompoundTag) {
+							$states[] = compoundToArray($blockCompound);
+						}
+					}
+					if (!empty($states)) {
+						return $states;
+					}
+				}
+			}
+		} catch (\Throwable $e) {
+			// Fallback to standard network stream if parsing as palette fails
+		}
+	}
+
+	// Default fallback for canonical_block_states.nbt
+	$stream = new NetworkBinaryStream($content);
 	while (!$stream->feof()) {
-		$tag = $stream->getNbtCompoundRoot();
-		if ($tag instanceof CompoundTag) {
-			$states[] = compoundToArray($tag);
+		try {
+			$tag = $stream->getNbtCompoundRoot();
+			if ($tag instanceof CompoundTag) {
+				$states[] = compoundToArray($tag);
+			}
+		} catch (\Throwable $e) {
+			break;
 		}
 	}
 	return $states;
