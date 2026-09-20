@@ -12,7 +12,7 @@ A script to update `r12_to_current_block_map.json` using Bedrock `canonical_bloc
 
 ```text
 .
-├── update_r12_pipeline.php
+├── r12updater.php
 ├── input/
 │   ├── old/
 │   │   ├── canonical_block_states.nbt
