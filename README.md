@@ -15,9 +15,9 @@ A script to update `r12_to_current_block_map.json` using Bedrock `canonical_bloc
 ├── r12updater.php
 ├── input/
 │   ├── old/
-│   │   ├── canonical_block_states.nbt
+│   │   ├── canonical_block_states.nbt / block_palette.nbt
 │   │   └── r12_to_current_block_map.json
 │   └── new/
-│       └── canonical_block_states.nbt
+│       └── canonical_block_states.nbt / block_palette.nbt
 └── output/
     └── r12_to_current_block_map.json   (generated automatically)
