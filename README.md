@@ -1,6 +1,6 @@
 # BetterAltay R12 Map Updater
 
-A script to update `r12_to_current_block_map.json` using Bedrock `canonical_block_states.nbt` / block_palette files for BetterAltay.
+A script to update `r12_to_current_block_map.json` using Bedrock `canonical_block_states.nbt` / `block_palette` files for BetterAltay.
 
 ## Features & Current Scope
 - **Smart State Updating:** Automatically updates existing block states within the R12 map.
