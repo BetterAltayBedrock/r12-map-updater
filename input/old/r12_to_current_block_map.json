@@ -1029,6 +1029,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -1041,6 +1042,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -1053,6 +1055,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -1065,6 +1068,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -1077,6 +1081,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -1089,6 +1094,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -1101,6 +1107,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -1113,6 +1120,7 @@
         "blockState": {
             "name": "minecraft:acacia_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -1798,6 +1806,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -1810,6 +1819,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -1822,6 +1832,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -1834,6 +1845,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -1846,6 +1858,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -1858,6 +1871,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -1870,6 +1884,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -1882,6 +1897,7 @@
         "blockState": {
             "name": "minecraft:andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -4422,6 +4438,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -4434,6 +4451,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -4446,6 +4464,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -4458,6 +4477,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -4470,6 +4490,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -4482,6 +4503,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -4494,6 +4516,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -4506,6 +4529,7 @@
         "blockState": {
             "name": "minecraft:birch_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -5577,6 +5601,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -5589,6 +5614,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -5601,6 +5627,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -5613,6 +5640,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -5625,6 +5653,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -5637,6 +5666,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -5649,6 +5679,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -5661,6 +5692,7 @@
         "blockState": {
             "name": "minecraft:brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -11021,6 +11053,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -11033,6 +11066,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -11045,6 +11079,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -11057,6 +11092,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -11069,6 +11105,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -11081,6 +11118,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -11093,6 +11131,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -11105,6 +11144,7 @@
         "blockState": {
             "name": "minecraft:dark_oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -11325,6 +11365,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -11337,6 +11378,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -11349,6 +11391,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -11361,6 +11404,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -11373,6 +11417,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -11385,6 +11430,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -11397,6 +11443,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -11409,6 +11456,7 @@
         "blockState": {
             "name": "minecraft:dark_prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -12256,6 +12304,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -12268,6 +12317,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -12280,6 +12330,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -12292,6 +12343,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -12304,6 +12356,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -12316,6 +12369,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -12328,6 +12382,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -12340,6 +12395,7 @@
         "blockState": {
             "name": "minecraft:diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -14926,6 +14982,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -14938,6 +14995,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -14950,6 +15008,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -14962,6 +15021,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -14974,6 +15034,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -14986,6 +15047,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -14998,6 +15060,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -15010,6 +15073,7 @@
         "blockState": {
             "name": "minecraft:end_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -15413,7 +15477,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:oak_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15422,7 +15491,12 @@
         "meta": 1,
         "blockState": {
             "name": "minecraft:spruce_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15431,7 +15505,12 @@
         "meta": 2,
         "blockState": {
             "name": "minecraft:birch_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15440,7 +15519,12 @@
         "meta": 3,
         "blockState": {
             "name": "minecraft:jungle_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15449,7 +15533,12 @@
         "meta": 4,
         "blockState": {
             "name": "minecraft:acacia_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15458,7 +15547,12 @@
         "meta": 5,
         "blockState": {
             "name": "minecraft:dark_oak_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15467,7 +15561,12 @@
         "meta": 6,
         "blockState": {
             "name": "minecraft:oak_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -15476,7 +15575,12 @@
         "meta": 7,
         "blockState": {
             "name": "minecraft:oak_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -16497,7 +16601,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -16735,6 +16844,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -16747,6 +16857,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -16759,6 +16870,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -16771,6 +16883,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -16783,6 +16896,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -16795,6 +16909,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -16807,6 +16922,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -16819,6 +16935,7 @@
         "blockState": {
             "name": "minecraft:granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -17234,7 +17351,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:hard_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17387,7 +17509,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:hard_white_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17396,7 +17523,12 @@
         "meta": 1,
         "blockState": {
             "name": "minecraft:hard_orange_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17405,7 +17537,12 @@
         "meta": 2,
         "blockState": {
             "name": "minecraft:hard_magenta_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17414,7 +17551,12 @@
         "meta": 3,
         "blockState": {
             "name": "minecraft:hard_light_blue_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17423,7 +17565,12 @@
         "meta": 4,
         "blockState": {
             "name": "minecraft:hard_yellow_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17432,7 +17579,12 @@
         "meta": 5,
         "blockState": {
             "name": "minecraft:hard_lime_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17441,7 +17593,12 @@
         "meta": 6,
         "blockState": {
             "name": "minecraft:hard_pink_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17450,7 +17607,12 @@
         "meta": 7,
         "blockState": {
             "name": "minecraft:hard_gray_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17459,7 +17621,12 @@
         "meta": 8,
         "blockState": {
             "name": "minecraft:hard_light_gray_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17468,7 +17635,12 @@
         "meta": 9,
         "blockState": {
             "name": "minecraft:hard_cyan_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17477,7 +17649,12 @@
         "meta": 10,
         "blockState": {
             "name": "minecraft:hard_purple_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17486,7 +17663,12 @@
         "meta": 11,
         "blockState": {
             "name": "minecraft:hard_blue_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17495,7 +17677,12 @@
         "meta": 12,
         "blockState": {
             "name": "minecraft:hard_brown_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17504,7 +17691,12 @@
         "meta": 13,
         "blockState": {
             "name": "minecraft:hard_green_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17513,7 +17705,12 @@
         "meta": 14,
         "blockState": {
             "name": "minecraft:hard_red_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -17522,7 +17719,12 @@
         "meta": 15,
         "blockState": {
             "name": "minecraft:hard_black_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -18136,7 +18338,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:iron_bars",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -19949,6 +20156,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -19961,6 +20169,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -19973,6 +20182,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -19985,6 +20195,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -19997,6 +20208,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -20009,6 +20221,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -20021,6 +20234,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -20033,6 +20247,7 @@
         "blockState": {
             "name": "minecraft:jungle_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -23227,6 +23442,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -23239,6 +23455,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -23251,6 +23468,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -23263,6 +23481,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -23275,6 +23494,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -23287,6 +23507,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -23299,6 +23520,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -23311,6 +23533,7 @@
         "blockState": {
             "name": "minecraft:mossy_cobblestone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -23323,6 +23546,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -23335,6 +23559,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -23347,6 +23572,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -23359,6 +23585,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -23371,6 +23598,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -23383,6 +23611,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -23395,6 +23624,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -23407,6 +23637,7 @@
         "blockState": {
             "name": "minecraft:mossy_stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -23445,7 +23676,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:nether_brick_fence",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -23455,6 +23691,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -23467,6 +23704,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -23479,6 +23717,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -23491,6 +23730,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -23503,6 +23743,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -23515,6 +23756,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -23527,6 +23769,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -23539,6 +23782,7 @@
         "blockState": {
             "name": "minecraft:nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -23622,6 +23866,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -23634,6 +23879,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -23646,6 +23892,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -23658,6 +23905,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -23670,6 +23918,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -23682,6 +23931,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -23694,6 +23944,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -23706,6 +23957,7 @@
         "blockState": {
             "name": "minecraft:normal_stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -23727,6 +23979,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -23739,6 +23992,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -23751,6 +24005,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -23763,6 +24018,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -23775,6 +24031,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -23787,6 +24044,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -23799,6 +24057,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -23811,6 +24070,7 @@
         "blockState": {
             "name": "minecraft:oak_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -24466,6 +24726,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -24478,6 +24739,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -24490,6 +24752,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -24502,6 +24765,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -24514,6 +24778,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -24526,6 +24791,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -24538,6 +24804,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -24550,6 +24817,7 @@
         "blockState": {
             "name": "minecraft:polished_andesite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -24562,6 +24830,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -24574,6 +24843,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -24586,6 +24856,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -24598,6 +24869,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -24610,6 +24882,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -24622,6 +24895,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -24634,6 +24908,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -24646,6 +24921,7 @@
         "blockState": {
             "name": "minecraft:polished_diorite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -24658,6 +24934,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -24670,6 +24947,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -24682,6 +24960,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -24694,6 +24973,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -24706,6 +24986,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -24718,6 +24999,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -24730,6 +25012,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -24742,6 +25025,7 @@
         "blockState": {
             "name": "minecraft:polished_granite_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -25322,6 +25606,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -25334,6 +25619,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -25346,6 +25632,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -25358,6 +25645,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -25370,6 +25658,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -25382,6 +25671,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -25394,6 +25684,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -25406,6 +25697,7 @@
         "blockState": {
             "name": "minecraft:prismarine_bricks_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -25418,6 +25710,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -25430,6 +25723,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -25442,6 +25736,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -25454,6 +25749,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -25466,6 +25762,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -25478,6 +25775,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -25490,6 +25788,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -25502,6 +25801,7 @@
         "blockState": {
             "name": "minecraft:prismarine_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -25918,6 +26218,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -25930,6 +26231,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -25942,6 +26244,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -25954,6 +26257,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -25966,6 +26270,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -25978,6 +26283,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -25990,6 +26296,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -26002,6 +26309,7 @@
         "blockState": {
             "name": "minecraft:purpur_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -26199,6 +26507,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -26211,6 +26520,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -26223,6 +26533,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -26235,6 +26546,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -26247,6 +26559,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -26259,6 +26572,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -26271,6 +26585,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -26283,6 +26598,7 @@
         "blockState": {
             "name": "minecraft:quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -26897,6 +27213,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -26909,6 +27226,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -26921,6 +27239,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -26933,6 +27252,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -26945,6 +27265,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -26957,6 +27278,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -26969,6 +27291,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -26981,6 +27304,7 @@
         "blockState": {
             "name": "minecraft:red_nether_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -27029,6 +27353,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -27041,6 +27366,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -27053,6 +27379,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -27065,6 +27392,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -27077,6 +27405,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -27089,6 +27418,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -27101,6 +27431,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -27113,6 +27444,7 @@
         "blockState": {
             "name": "minecraft:red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -27847,6 +28179,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -27859,6 +28192,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -27871,6 +28205,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -27883,6 +28218,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -27895,6 +28231,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -27907,6 +28244,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -27919,6 +28257,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -27931,6 +28270,7 @@
         "blockState": {
             "name": "minecraft:sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -28974,6 +29314,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -28986,6 +29327,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -28998,6 +29340,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -29010,6 +29353,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -29022,6 +29366,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -29034,6 +29379,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -29046,6 +29392,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -29058,6 +29405,7 @@
         "blockState": {
             "name": "minecraft:smooth_quartz_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -29070,6 +29418,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -29082,6 +29431,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -29094,6 +29444,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -29106,6 +29457,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -29118,6 +29470,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -29130,6 +29483,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -29142,6 +29496,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -29154,6 +29509,7 @@
         "blockState": {
             "name": "minecraft:smooth_red_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -29166,6 +29522,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -29178,6 +29535,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -29190,6 +29548,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -29202,6 +29561,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -29214,6 +29574,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -29226,6 +29587,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -29238,6 +29600,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -29250,6 +29613,7 @@
         "blockState": {
             "name": "minecraft:smooth_sandstone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -30523,6 +30887,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -30535,6 +30900,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -30547,6 +30913,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -30559,6 +30926,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -30571,6 +30939,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -30583,6 +30952,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -30595,6 +30965,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -30607,6 +30978,7 @@
         "blockState": {
             "name": "minecraft:spruce_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -31234,7 +31606,12 @@
         "meta": 0,
         "blockState": {
             "name": "minecraft:white_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31243,7 +31620,12 @@
         "meta": 1,
         "blockState": {
             "name": "minecraft:orange_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31252,7 +31634,12 @@
         "meta": 2,
         "blockState": {
             "name": "minecraft:magenta_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31261,7 +31648,12 @@
         "meta": 3,
         "blockState": {
             "name": "minecraft:light_blue_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31270,7 +31662,12 @@
         "meta": 4,
         "blockState": {
             "name": "minecraft:yellow_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31279,7 +31676,12 @@
         "meta": 5,
         "blockState": {
             "name": "minecraft:lime_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31288,7 +31690,12 @@
         "meta": 6,
         "blockState": {
             "name": "minecraft:pink_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31297,7 +31704,12 @@
         "meta": 7,
         "blockState": {
             "name": "minecraft:gray_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31306,7 +31718,12 @@
         "meta": 8,
         "blockState": {
             "name": "minecraft:light_gray_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31315,7 +31732,12 @@
         "meta": 9,
         "blockState": {
             "name": "minecraft:cyan_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31324,7 +31746,12 @@
         "meta": 10,
         "blockState": {
             "name": "minecraft:purple_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31333,7 +31760,12 @@
         "meta": 11,
         "blockState": {
             "name": "minecraft:blue_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31342,7 +31774,12 @@
         "meta": 12,
         "blockState": {
             "name": "minecraft:brown_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31351,7 +31788,12 @@
         "meta": 13,
         "blockState": {
             "name": "minecraft:green_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31360,7 +31802,12 @@
         "meta": 14,
         "blockState": {
             "name": "minecraft:red_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -31369,7 +31816,12 @@
         "meta": 15,
         "blockState": {
             "name": "minecraft:black_stained_glass_pane",
-            "states": [],
+            "states": {
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0
+            },
             "version": 18168865
         }
     },
@@ -32035,6 +32487,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -32047,6 +32500,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -32059,6 +32513,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -32071,6 +32526,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -32083,6 +32539,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -32095,6 +32552,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -32107,6 +32565,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -32119,6 +32578,7 @@
         "blockState": {
             "name": "minecraft:stone_brick_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -33203,6 +33663,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 0
             },
@@ -33215,6 +33676,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 1
             },
@@ -33227,6 +33689,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 2
             },
@@ -33239,6 +33702,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 0,
                 "weirdo_direction": 3
             },
@@ -33251,6 +33715,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 0
             },
@@ -33263,6 +33728,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 1
             },
@@ -33275,6 +33741,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 2
             },
@@ -33287,6 +33754,7 @@
         "blockState": {
             "name": "minecraft:stone_stairs",
             "states": {
+                "minecraft:corner": "none",
                 "upside_down_bit": 1,
                 "weirdo_direction": 3
             },
@@ -34374,6 +34842,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 0
             },
@@ -34388,6 +34860,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 0
             },
@@ -34402,6 +34878,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 1
             },
@@ -34416,6 +34896,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 1
             },
@@ -34430,6 +34914,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 0
             },
@@ -34444,6 +34932,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 0
             },
@@ -34458,6 +34950,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 1
             },
@@ -34472,6 +34968,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 0,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 1
             },
@@ -34486,6 +34986,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 0
             },
@@ -34500,6 +35004,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 0
             },
@@ -34514,6 +35022,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 1
             },
@@ -34528,6 +35040,10 @@
             "states": {
                 "attached_bit": 0,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 1
             },
@@ -34542,6 +35058,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 0
             },
@@ -34556,6 +35076,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 0
             },
@@ -34570,6 +35094,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 0,
                 "suspended_bit": 1
             },
@@ -34584,6 +35112,10 @@
             "states": {
                 "attached_bit": 1,
                 "disarmed_bit": 1,
+                "minecraft:connection_east": 0,
+                "minecraft:connection_north": 0,
+                "minecraft:connection_south": 0,
+                "minecraft:connection_west": 0,
                 "powered_bit": 1,
                 "suspended_bit": 1
             },
